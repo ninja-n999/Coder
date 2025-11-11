@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Glasses - Lenskart Clone</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <img src="https://static.lenskart.com/media/desktop/img/site-images/main_logo.svg" alt="Logo">
+            </div>
+            <div class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="products.html">EYEGLASSES</a>
+                <a href="sunglasses.html">SUNGLASSES</a>
+                <a href="computer-glasses.html" class="active">COMPUTER GLASSES</a>
+                <a href="contact-lenses.html">CONTACT LENSES</a>
+            </div>
+        </div>
+        <div class="nav-right">
+            <div class="search-bar">
+                <input type="text" placeholder="What are you looking for?">
+                <i class="fas fa-search"></i>
+            </div>
+            <div class="nav-icons">
+                <div class="profile-dropdown">
+                    <i class="fas fa-user"></i>
+                    <div class="profile-dropdown-content">
+                        <a href="#"><i class="fas fa-sign-in-alt"></i> Login</a>
+                        <a href="#"><i class="fas fa-user-plus"></i> Register</a>
+                        <div class="divider"></div>
+                        <a href="#"><i class="fas fa-user-circle"></i> My Profile</a>
+                        <a href="#"><i class="fas fa-shopping-bag"></i> My Orders</a>
+                        <a href="#"><i class="fas fa-heart"></i> Wishlist</a>
+                        <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                        <div class="divider"></div>
+                        <a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+                <i class="fas fa-heart"></i>
+                <div class="cart-dropdown">
+                    <i class="fas fa-shopping-bag"></i>
+                    <div class="cart-dropdown-content">
+                        <div class="cart-header">
+                            <h3>Your Cart</h3>
+                            <span class="cart-count">2 items</span>
+                        </div>
+                        <div class="cart-items">
+                            <div class="cart-item">
+                                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Blue Cut Pro">
+                                <div class="cart-item-details">
+                                    <h4>Blue Cut Pro</h4>
+                                    <p>₹1,299</p>
+                                    <div class="quantity-controls">
+                                        <button class="quantity-btn">-</button>
+                                        <span>1</span>
+                                        <button class="quantity-btn">+</button>
+                                    </div>
+                                </div>
+                                <button class="remove-item"><i class="fas fa-times"></i></button>
+                            </div>
+                            <div class="cart-item">
+                                <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Zero Power">
+                                <div class="cart-item-details">
+                                    <h4>Zero Power</h4>
+                                    <p>₹1,499</p>
+                                    <div class="quantity-controls">
+                                        <button class="quantity-btn">-</button>
+                                        <span>1</span>
+                                        <button class="quantity-btn">+</button>
+                                    </div>
+                                </div>
+                                <button class="remove-item"><i class="fas fa-times"></i></button>
+                            </div>
+                        </div>
+                        <div class="cart-summary">
+                            <div class="subtotal">
+                                <span>Subtotal:</span>
+                                <span>₹2,798</span>
+                            </div>
+                            <div class="cart-buttons">
+                                <a href="#" class="view-cart-btn">View Cart</a>
+                                <a href="#" class="checkout-btn">Checkout</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Products Header -->
+    <div class="products-header">
+        <h1>Computer Glasses Collection</h1>
+    </div>
+
+    <!-- Blue Cut Pro Section -->
+    <section class="blue-cut-pro">
+        <div class="blue-cut-pro-content">
+            <div class="blue-cut-pro-text">
+                <h2>Blue Cut Pro</h2>
+                <p>Experience the ultimate protection for your eyes with our advanced Blue Cut Pro technology. These specially designed computer glasses block harmful blue light and reduce digital eye strain.</p>
+                <div class="blue-cut-pro-features">
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Blue Light Protection</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-eye"></i>
+                        <span>Reduced Eye Strain</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-sun"></i>
+                        <span>Anti-Glare Coating</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-bolt"></i>
+                        <span>Instant Comfort</span>
+                    </div>
+                </div>
+                <a href="#products" class="blue-cut-pro-cta">Shop Now</a>
+            </div>
+            <div class="blue-cut-pro-image">
+                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Blue Cut Pro Glasses">
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-grid">
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Blue Cut Pro Glasses">
+                <div class="product-overlay">
+                    <button class="try-on-btn">Try On</button>
+                    <div class="product-actions">
+                        <a href="cart.html" class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </a>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Blue Cut Pro</h3>
+                <p class="product-description">Blue Light Blocking Glasses</p>
+                <p class="product-price">₹1,299</p>
+                <div class="product-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                    <span>(4.5)</span>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Classic Shield Glasses">
+                <div class="product-overlay">
+                    <button class="try-on-btn">Try On</button>
+                    <div class="product-actions">
+                        <a href="cart.html" class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </a>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Classic Shield</h3>
+                <p class="product-description">Classic Blue Light Glasses</p>
+                <p class="product-price">₹1,999</p>
+                <div class="product-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                    <span>(4.0)</span>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Urban Lite Glasses">
+                <div class="product-overlay">
+                    <button class="try-on-btn">Try On</button>
+                    <div class="product-actions">
+                        <a href="cart.html" class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </a>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Urban Lite</h3>
+                <p class="product-description">Lightweight Computer Glasses</p>
+                <p class="product-price">₹1,799</p>
+                <div class="product-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                    <i class="far fa-star"></i>
+                    <span>(3.5)</span>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Zero Power Glasses">
+                <div class="product-overlay">
+                    <button class="try-on-btn">Try On</button>
+                    <div class="product-actions">
+                        <a href="cart.html" class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </a>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Zero Power</h3>
+                <p class="product-description">Anti-Glare Computer Glasses</p>
+                <p class="product-price">₹1,499</p>
+                <div class="product-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                    <span>(4.0)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <ul>
+                    <li><a href="#">About Lenskart</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Store Locator</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-twitter"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Lenskart Clone. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html> 

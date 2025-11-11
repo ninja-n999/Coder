@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunglasses - Lenskart Clone</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <img src="https://static.lenskart.com/media/desktop/img/site-images/main_logo.svg" alt="Logo">
+            </div>
+            <div class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="products.html">EYEGLASSES</a>
+                <a href="sunglasses.html" class="active">SUNGLASSES</a>
+                <a href="computer-glasses.html">COMPUTER GLASSES</a>
+                <a href="contact-lenses.html">CONTACT LENSES</a>
+            </div>
+        </div>
+        <div class="nav-right">
+            <div class="search-bar">
+                <input type="text" placeholder="What are you looking for?">
+                <i class="fas fa-search"></i>
+            </div>
+            <div class="nav-icons">
+                <div class="profile-dropdown">
+                    <i class="fas fa-user"></i>
+                    <div class="profile-dropdown-content">
+                        <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                        <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                        <div class="divider"></div>
+                        <a href="#"><i class="fas fa-user-circle"></i> My Profile</a>
+                        <a href="#"><i class="fas fa-shopping-bag"></i> My Orders</a>
+                        <a href="#"><i class="fas fa-heart"></i> Wishlist</a>
+                        <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                        <div class="divider"></div>
+                        <a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+                <i class="fas fa-heart"></i>
+                <div class="cart-dropdown">
+                    <i class="fas fa-shopping-bag"></i>
+                    <div class="cart-dropdown-content">
+                        <div class="cart-header">
+                            <h3>Your Cart</h3>
+                            <span class="cart-count">0 items</span>
+                        </div>
+                        <div class="cart-items">
+                            <!-- Cart items will be dynamically added here -->
+                        </div>
+                        <div class="cart-summary">
+                            <div class="subtotal">
+                                <span>Subtotal:</span>
+                                <span>₹0</span>
+                            </div>
+                            <div class="cart-buttons">
+                                <a href="cart.html" class="view-cart-btn">View Cart</a>
+                                <a href="#" class="checkout-btn">Checkout</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Products Header -->
+    <section class="products-header">
+        <h1>Sunglasses Collection</h1>
+        <div class="filters">
+            <select class="filter-select">
+                <option value="">Sort By</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="popular">Most Popular</option>
+            </select>
+            <select class="filter-select">
+                <option value="">Brand</option>
+                <option value="ray-ban">Ray-Ban</option>
+                <option value="oakley">Oakley</option>
+                <option value="fastrack">Fastrack</option>
+            </select>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-grid">
+        <!-- Ray-Ban Aviator -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Ray-Ban Aviator">
+                <div class="product-overlay">
+                    <button class="try-on-btn">Try On</button>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Ray-Ban Aviator</h3>
+                <p class="product-description">Classic gold-tone frame with green lenses</p>
+                <p class="product-price">₹4,999</p>
+                <div class="product-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                    <span>(120)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Oakley Sport -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Oakley Sport">
+                <div class="product-overlay">
+                    <button class="try-on-btn">Try On</button>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Oakley Sport</h3>
+                <p class="product-description">Sporty design with polarized lenses</p>
+                <p class="product-price">₹5,499</p>
+                <div class="product-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <span>(85)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fastrack Wayfarer -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Fastrack Wayfarer">
+                <div class="product-overlay">
+                    <button class="try-on-btn">Try On</button>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Fastrack Wayfarer</h3>
+                <p class="product-description">Trendy black frame with UV protection</p>
+                <p class="product-price">₹2,999</p>
+                <div class="product-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                    <span>(65)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Vogue Cat Eye -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Vogue Cat Eye">
+                <div class="product-overlay">
+                    <button class="try-on-btn">Try On</button>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Vogue Cat Eye</h3>
+                <p class="product-description">Stylish cat-eye frame with gradient lenses</p>
+                <p class="product-price">₹3,499</p>
+                <div class="product-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                    <span>(95)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <ul>
+                    <li><a href="#">About Lenskart</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Store Locator</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-twitter"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Lenskart Clone. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html> 

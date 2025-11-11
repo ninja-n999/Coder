@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lenskart Clone</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <img src="https://static.lenskart.com/media/desktop/img/site-images/main_logo.svg" alt="Logo">
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="active">HOME</a>
+                <a href="products.html">EYEGLASSES</a>
+                <a href="sunglasses.html">SUNGLASSES</a>
+                <a href="computer-glasses.html">COMPUTER GLASSES</a>
+                <a href="contact-lenses.html">CONTACT LENSES</a>
+            </div>
+        </div>
+        <div class="nav-right">
+            <div class="search-bar">
+                <input type="text" placeholder="What are you looking for?">
+                <i class="fas fa-search"></i>
+            </div>
+            <div class="nav-icons">
+                <div class="profile-dropdown">
+                    <i class="fas fa-user"></i>
+                    <div class="profile-dropdown-content">
+                        <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                        <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                        <div class="divider"></div>
+                        <a href="#"><i class="fas fa-user-circle"></i> My Profile</a>
+                        <a href="#"><i class="fas fa-shopping-bag"></i> My Orders</a>
+                        <a href="#"><i class="fas fa-heart"></i> Wishlist</a>
+                        <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                        <div class="divider"></div>
+                        <a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+                <div class="favorites-dropdown">
+                    <i class="fas fa-heart"></i>
+                    <span class="favorites-count">0</span>
+                    <div class="favorites-dropdown-content">
+                        <div class="favorites-header">
+                            <h3>Your Favorites</h3>
+                            <span class="favorites-items-count">0 items</span>
+                        </div>
+                        <div class="favorites-items">
+                            <div class="empty-favorites">
+                                <i class="fas fa-heart"></i>
+                                <p>Your favorites list is empty</p>
+                                <a href="products.html" class="browse-btn">Browse Products</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="cart-dropdown">
+                    <i class="fas fa-shopping-bag"></i>
+                    <div class="cart-dropdown-content">
+                        <div class="cart-header">
+                            <h3>Your Cart</h3>
+                            <span class="cart-count">0 items</span>
+                        </div>
+                        <div class="cart-items">
+                            <!-- Cart items will be dynamically added here -->
+                        </div>
+                        <div class="cart-summary">
+                            <div class="subtotal">
+                                <span>Subtotal:</span>
+                                <span>₹0</span>
+                            </div>
+                            <div class="cart-buttons">
+                                <a href="cart.html" class="view-cart-btn">View Cart</a>
+                                <a href="#" class="checkout-btn">Checkout</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>NEW ARRIVALS</h1>
+            <p>Starting at ₹999</p>
+            <a href="products.html" class="shop-now-btn">SHOP NOW</a>
+        </div>
+    </section>
+
+    <!-- Eyeglasses Grid Section -->
+    <section class="eyeglasses-grid">
+        <h2>Featured Eyeglasses</h2>
+        <div class="glasses-container">
+            <div class="glasses-item">
+                <div class="glasses-image">
+                    <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Round Frame Glasses">
+                    <div class="glasses-overlay">
+                        <div class="glasses-info">
+                            <h3>Round Frame</h3>
+                            <p>Classic Design</p>
+                            <span class="price">₹1,999</span>
+                            <button class="view-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="glasses-item">
+                <div class="glasses-image">
+                    <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Ray-Ban Glasses">
+                    <div class="glasses-overlay">
+                        <div class="glasses-info">
+                            <h3>Ray-Ban</h3>
+                            <p>Classic Aviator</p>
+                            <span class="price">₹4,999</span>
+                            <button class="view-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="glasses-item">
+                <div class="glasses-image">
+                    <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Cat Eye Glasses">
+                    <div class="glasses-overlay">
+                        <div class="glasses-info">
+                            <h3>Cat Eye</h3>
+                            <p>Trendy Look</p>
+                            <span class="price">₹2,999</span>
+                            <button class="view-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="glasses-item">
+                <div class="glasses-image">
+                    <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Rectangle Frame Glasses">
+                    <div class="glasses-overlay">
+                        <div class="glasses-info">
+                            <h3>Rectangle Frame</h3>
+                            <p>Professional Style</p>
+                            <span class="price">₹3,499</span>
+                            <button class="view-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eyeglasses Showcase Section -->
+    <section class="eyeglasses-showcase">
+        <div class="showcase-container">
+            <div class="showcase-text">
+                <h2>Premium Eyeglasses Collection</h2>
+                <p>Discover our latest collection of stylish and comfortable eyeglasses</p>
+                <div class="showcase-features">
+                    <div class="feature-item">
+                        <i class="fas fa-glasses"></i>
+                        <span>Trending Styles</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Authentic</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-truck"></i>
+                        <span>Free Shipping</span>
+                    </div>
+                </div>
+                <a href="products.html" class="explore-btn">Explore Collection</a>
+            </div>
+            <div class="showcase-images">
+                <div class="image-grid">
+                    <div class="image-item large">
+                        <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Premium Eyeglasses">
+                        <div class="image-overlay">
+                            <h3>Designer Collection</h3>
+                            <p>Starting at ₹3,999</p>
+                        </div>
+                    </div>
+                    <div class="image-item">
+                        <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Designer Frames">
+                        <div class="image-overlay">
+                            <h3>Modern Frames</h3>
+                            <p>From ₹2,499</p>
+                        </div>
+                    </div>
+                    <div class="image-item">
+                        <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Trending Styles">
+                        <div class="image-overlay">
+                            <h3>Trending Styles</h3>
+                            <p>From ₹1,999</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <h2>Shop By Category</h2>
+        <div class="category-grid">
+            <a href="products.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Eyeglasses">
+                <h3>Eyeglasses</h3>
+            </a>
+            <a href="sunglasses.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80" alt="Sunglasses">
+                <h3>Sunglasses</h3>
+            </a>
+            <a href="computer-glasses.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=800&q=80" alt="Computer Glasses">
+                <h3>Computer Glasses</h3>
+            </a>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <h2>Featured Products</h2>
+        <div class="featured-grid">
+            <div class="featured-card">
+                <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Premium Collection">
+                <div class="featured-info">
+                    <h3>Premium Collection</h3>
+                    <p>Discover our latest premium frames</p>
+                    <a href="products.html" class="view-more">View More</a>
+                </div>
+            </div>
+            <div class="featured-card">
+                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Trending Styles">
+                <div class="featured-info">
+                    <h3>Trending Styles</h3>
+                    <p>Most popular designs this season</p>
+                    <a href="products.html" class="view-more">View More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="feature">
+            <i class="fas fa-truck"></i>
+            <h3>Free Shipping</h3>
+            <p>On orders above ₹999</p>
+        </div>
+        <div class="feature">
+            <i class="fas fa-undo"></i>
+            <h3>14 Day Returns</h3>
+            <p>Hassle free returns</p>
+        </div>
+        <div class="feature">
+            <i class="fas fa-shield-alt"></i>
+            <h3>100% Authentic</h3>
+            <p>Products from top brands</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <ul>
+                    <li><a href="#">About Lenskart</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Store Locator</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-twitter"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Lenskart Clone. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html> 

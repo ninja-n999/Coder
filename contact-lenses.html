@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Lenses Collection</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <img src="logo.png" alt="Logo">
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="contact-lenses.html" class="active">Contact Lenses</a>
+                <a href="about.html">About</a>
+            </div>
+        </div>
+        <div class="nav-right">
+            <div class="search-bar">
+                <input type="text" placeholder="Search...">
+                <i class="fas fa-search"></i>
+            </div>
+            <div class="nav-icons">
+                <a href="wishlist.html" class="icon-link">
+                    <i class="fas fa-heart"></i>
+                </a>
+                <a href="cart.html" class="icon-link">
+                    <i class="fas fa-shopping-cart"></i>
+                </a>
+                <div class="profile-dropdown">
+                    <i class="fas fa-user"></i>
+                    <div class="profile-dropdown-content">
+                        <a href="login.html">
+                            <i class="fas fa-sign-in-alt"></i>
+                            <span>Login</span>
+                        </a>
+                        <a href="register.html">
+                            <i class="fas fa-user-plus"></i>
+                            <span>Register</span>
+                        </a>
+                        <div class="divider"></div>
+                        <a href="profile.html">
+                            <i class="fas fa-user-circle"></i>
+                            <span>My Profile</span>
+                        </a>
+                        <a href="orders.html">
+                            <i class="fas fa-box"></i>
+                            <span>My Orders</span>
+                        </a>
+                        <a href="wishlist.html">
+                            <i class="fas fa-heart"></i>
+                            <span>Wishlist</span>
+                        </a>
+                        <div class="divider"></div>
+                        <a href="settings.html">
+                            <i class="fas fa-cog"></i>
+                            <span>Settings</span>
+                        </a>
+                        <a href="logout.html">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Logout</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Lenses Collection -->
+    <section class="contact-lenses-collection">
+        <div class="contact-lenses-header">
+            <h2>Contact Lenses Collection</h2>
+            <div class="filters">
+                <select class="sort-by">
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="rating">Rating</option>
+                </select>
+                <select class="filter-by">
+                    <option value="all">All Types</option>
+                    <option value="daily">Daily Disposable</option>
+                    <option value="monthly">Monthly</option>
+                    <option value="colored">Colored</option>
+                    <option value="toric">Toric</option>
+                    <option value="multifocal">Multifocal</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="contact-lenses-grid">
+            <!-- Daily Disposable Lenses -->
+            <div class="contact-lens-card" data-type="daily">
+                <div class="contact-lens-image" data-type="daily">
+                    <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Daily Disposable Lenses">
+                    <span class="contact-lens-type">Daily Disposable</span>
+                </div>
+                <div class="contact-lens-info">
+                    <h3>Acuvue Moist</h3>
+                    <p class="contact-lens-description">Comfortable daily disposable lenses with UV protection</p>
+                    <p class="contact-lens-price">₹1,999</p>
+                    <div class="contact-lens-rating">
+                        ★★★★★ <span>4.8</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Monthly Lenses -->
+            <div class="contact-lens-card" data-type="monthly">
+                <div class="contact-lens-image" data-type="monthly">
+                    <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Monthly Lenses">
+                    <span class="contact-lens-type">Monthly</span>
+                </div>
+                <div class="contact-lens-info">
+                    <h3>Air Optix</h3>
+                    <p class="contact-lens-description">Breathable monthly lenses for all-day comfort</p>
+                    <p class="contact-lens-price">₹2,499</p>
+                    <div class="contact-lens-rating">
+                        ★★★★★ <span>4.7</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colored Lenses -->
+            <div class="contact-lens-card" data-type="colored">
+                <div class="contact-lens-image" data-type="colored">
+                    <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Colored Lenses">
+                    <span class="contact-lens-type">Colored</span>
+                </div>
+                <div class="contact-lens-info">
+                    <h3>FreshLook Colorblends</h3>
+                    <p class="contact-lens-description">Natural-looking colored lenses with enhanced depth</p>
+                    <p class="contact-lens-price">₹2,999</p>
+                    <div class="contact-lens-rating">
+                        ★★★★★ <span>4.9</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Toric Lenses -->
+            <div class="contact-lens-card" data-type="toric">
+                <div class="contact-lens-image" data-type="toric">
+                    <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Toric Lenses">
+                    <span class="contact-lens-type">Toric</span>
+                </div>
+                <div class="contact-lens-info">
+                    <h3>Biofinity Toric</h3>
+                    <p class="contact-lens-description">Specialized lenses for astigmatism correction</p>
+                    <p class="contact-lens-price">₹3,499</p>
+                    <div class="contact-lens-rating">
+                        ★★★★★ <span>4.6</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Multifocal Lenses -->
+            <div class="contact-lens-card" data-type="multifocal">
+                <div class="contact-lens-image" data-type="multifocal">
+                    <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Multifocal Lenses">
+                    <span class="contact-lens-type">Multifocal</span>
+                </div>
+                <div class="contact-lens-info">
+                    <h3>PureVision Multi-Focal</h3>
+                    <p class="contact-lens-description">Advanced lenses for presbyopia correction</p>
+                    <p class="contact-lens-price">₹3,999</p>
+                    <div class="contact-lens-rating">
+                        ★★★★★ <span>4.5</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html> 
